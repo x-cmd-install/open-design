@@ -33,27 +33,27 @@ Total: **2,393,234** lines of code across **10347** files in the top 5 languages
 ## Release
 
 - **Latest**: `open-design-v0.27.2` (2026-11-19)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-29
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 110,091 · **Forks**: 12,423 · **Open issues**: 2,393 · **Contributors**: 475
+- **Stars**: 110,283 · **Forks**: 12,442 · **Open issues**: 2,396 · **Contributors**: 476
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 3800 · **Open PRs**: 928 · **Closed issues**: 1831 · **Open issues**: 562 · **Commits**: 3884
+- **Releases**: 44 · **Merged PRs**: 3801 · **Open PRs**: 925 · **Closed issues**: 1839 · **Open issues**: 557 · **Commits**: 3885
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 71 | 232 | 10 | 118 | 42 |
-| last60d | 2026-09-30 | 6 | 302 | 422 | 58 | 234 | 176 |
-| 90d | 2026-08-31 | 13 | 664 | 586 | 147 | 307 | 358 |
-| last180d | 2026-06-02 | 35 | 2467 | 904 | 788 | 465 | 1754 |
-| 360d | 2025-12-04 | 44 | 3800 | 928 | 1831 | 562 | 3706 |
-| last720d | 2024-12-09 | 44 | 3800 | 928 | 1831 | 562 | 3884 |
+| 30d | 2026-10-31 | 3 | 71 | 229 | 10 | 113 | 43 |
+| last60d | 2026-10-01 | 6 | 303 | 413 | 63 | 227 | 177 |
+| 90d | 2026-09-01 | 12 | 648 | 578 | 153 | 300 | 359 |
+| last180d | 2026-06-03 | 34 | 2454 | 901 | 781 | 457 | 1755 |
+| 360d | 2025-12-05 | 44 | 3801 | 925 | 1839 | 557 | 3707 |
+| last720d | 2024-12-10 | 44 | 3801 | 925 | 1839 | 557 | 3885 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for open-design lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:22:23Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:51:37Z._
