@@ -32,39 +32,39 @@ Total: **2,393,470** lines of code across **10347** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `open-design-v0.27.2` (2026-11-19)
+- **Latest**: `open-design-v0.27.3` (2026-12-02)
 - **Last commit**: 2026-12-01
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 110,573 · **Forks**: 12,466 · **Open issues**: 2,408 · **Contributors**: 476
+- **Stars**: 110,756 · **Forks**: 12,478 · **Open issues**: 2,413 · **Contributors**: 476
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 3804 · **Open PRs**: 934 · **Closed issues**: 1841 · **Open issues**: 567 · **Commits**: 3887
+- **Releases**: 45 · **Merged PRs**: 3804 · **Open PRs**: 937 · **Closed issues**: 1841 · **Open issues**: 572 · **Commits**: 3887
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 74 | 237 | 10 | 120 | 45 |
-| last60d | 2026-10-02 | 6 | 305 | 420 | 63 | 234 | 179 |
-| 90d | 2026-09-02 | 12 | 638 | 587 | 152 | 309 | 361 |
-| last180d | 2026-06-04 | 34 | 2399 | 910 | 769 | 466 | 1757 |
-| 360d | 2025-12-06 | 44 | 3804 | 934 | 1841 | 567 | 3709 |
-| last720d | 2024-12-11 | 44 | 3804 | 934 | 1841 | 567 | 3887 |
+| 30d | 2026-11-02 | 4 | 74 | 237 | 9 | 118 | 45 |
+| last60d | 2026-10-03 | 7 | 304 | 421 | 63 | 238 | 179 |
+| 90d | 2026-09-03 | 13 | 632 | 585 | 151 | 312 | 361 |
+| last180d | 2026-06-05 | 35 | 2367 | 912 | 760 | 470 | 1757 |
+| 360d | 2025-12-07 | 45 | 3804 | 937 | 1841 | 572 | 3709 |
+| last720d | 2024-12-12 | 45 | 3804 | 937 | 1841 | 572 | 3887 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [open-design-0.27.2-mac-arm64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-mac-arm64.dmg) | 411.8 MiB | `other` |
-| [open-design-0.27.2-mac-arm64.dmg.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-mac-arm64.dmg.sha256) | 99 B | `other` |
-| [open-design-0.27.2-mac-x64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-mac-x64.dmg) | 430.8 MiB | `other` |
-| [open-design-0.27.2-mac-x64.dmg.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-mac-x64.dmg.sha256) | 97 B | `other` |
-| [open-design-0.27.2-win-x64-setup.exe](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-win-x64-setup.exe) | 444.4 MiB | `other` |
-| [open-design-0.27.2-win-x64-setup.exe.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-win-x64-setup.exe.sha256) | 104 B | `other` |
+| [open-design-0.27.3-mac-arm64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-arm64.dmg) | 411.9 MiB | `other` |
+| [open-design-0.27.3-mac-arm64.dmg.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-arm64.dmg.sha256) | 99 B | `other` |
+| [open-design-0.27.3-mac-x64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-x64.dmg) | 430.9 MiB | `other` |
+| [open-design-0.27.3-mac-x64.dmg.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-x64.dmg.sha256) | 97 B | `other` |
+| [open-design-0.27.3-win-x64-setup.exe](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-win-x64-setup.exe) | 444.5 MiB | `other` |
+| [open-design-0.27.3-win-x64-setup.exe.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-win-x64-setup.exe.sha256) | 104 B | `other` |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for open-design lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:36:55Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:57:11Z._

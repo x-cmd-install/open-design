@@ -32,39 +32,39 @@ x install open-design
 
 ## 发布
 
-- **最新版本**: `open-design-v0.27.2` (2026-11-19)
+- **最新版本**: `open-design-v0.27.3` (2026-12-02)
 - **最近提交**: 2026-12-01
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 110,573 · **Fork**: 12,466 · **开放 issue**: 2,408 · **贡献者**: 476
+- **Star**: 110,756 · **Fork**: 12,478 · **开放 issue**: 2,413 · **贡献者**: 476
 
 ## 累计统计
 
-- **发布数**: 44 · **已合并 PR**: 3804 · **开放 PR**: 934 · **已关闭 issue**: 1841 · **开放 issue**: 567 · **提交数**: 3887
+- **发布数**: 45 · **已合并 PR**: 3804 · **开放 PR**: 937 · **已关闭 issue**: 1841 · **开放 issue**: 572 · **提交数**: 3887
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 74 | 237 | 10 | 120 | 45 |
-| last60d | 2026-10-02 | 6 | 305 | 420 | 63 | 234 | 179 |
-| 90d | 2026-09-02 | 12 | 638 | 587 | 152 | 309 | 361 |
-| last180d | 2026-06-04 | 34 | 2399 | 910 | 769 | 466 | 1757 |
-| 360d | 2025-12-06 | 44 | 3804 | 934 | 1841 | 567 | 3709 |
-| last720d | 2024-12-11 | 44 | 3804 | 934 | 1841 | 567 | 3887 |
+| 30d | 2026-11-02 | 4 | 74 | 237 | 9 | 118 | 45 |
+| last60d | 2026-10-03 | 7 | 304 | 421 | 63 | 238 | 179 |
+| 90d | 2026-09-03 | 13 | 632 | 585 | 151 | 312 | 361 |
+| last180d | 2026-06-05 | 35 | 2367 | 912 | 760 | 470 | 1757 |
+| 360d | 2025-12-07 | 45 | 3804 | 937 | 1841 | 572 | 3709 |
+| last720d | 2024-12-12 | 45 | 3804 | 937 | 1841 | 572 | 3887 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [open-design-0.27.2-mac-arm64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-mac-arm64.dmg) | 411.8 MiB | `other` |
-| [open-design-0.27.2-mac-arm64.dmg.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-mac-arm64.dmg.sha256) | 99 B | `other` |
-| [open-design-0.27.2-mac-x64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-mac-x64.dmg) | 430.8 MiB | `other` |
-| [open-design-0.27.2-mac-x64.dmg.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-mac-x64.dmg.sha256) | 97 B | `other` |
-| [open-design-0.27.2-win-x64-setup.exe](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-win-x64-setup.exe) | 444.4 MiB | `other` |
-| [open-design-0.27.2-win-x64-setup.exe.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.2/open-design-0.27.2-win-x64-setup.exe.sha256) | 104 B | `other` |
+| [open-design-0.27.3-mac-arm64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-arm64.dmg) | 411.9 MiB | `other` |
+| [open-design-0.27.3-mac-arm64.dmg.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-arm64.dmg.sha256) | 99 B | `other` |
+| [open-design-0.27.3-mac-x64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-x64.dmg) | 430.9 MiB | `other` |
+| [open-design-0.27.3-mac-x64.dmg.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-x64.dmg.sha256) | 97 B | `other` |
+| [open-design-0.27.3-win-x64-setup.exe](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-win-x64-setup.exe) | 444.5 MiB | `other` |
+| [open-design-0.27.3-win-x64-setup.exe.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-win-x64-setup.exe.sha256) | 104 B | `other` |
 
 ## 改进这些数据
 
@@ -75,4 +75,4 @@ open-design 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T18:36:56Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T21:57:12Z._
