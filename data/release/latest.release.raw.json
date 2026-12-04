@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 431957811,
       "digest": "sha256:a34cb5b90a07b6aa531489783a4a69911f20b0e25762ebee06e0c91cb1c942b5",
-      "download_count": 556,
+      "download_count": 1957,
       "created_at": "2026-12-02T12:50:27Z",
       "updated_at": "2026-12-02T12:50:47Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-arm64.dmg"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:f2ef00d2de33c8318b8043b1c1a0497eaa88191912fe1675688b277f9ad0453f",
-      "download_count": 51,
+      "download_count": 159,
       "created_at": "2026-12-02T12:50:27Z",
       "updated_at": "2026-12-02T12:50:27Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-arm64.dmg.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 451873209,
       "digest": "sha256:c6fe9db8e86a45985c9333ba9d39b5b07d0f9c7945ce7d3ba90939101d2c7cff",
-      "download_count": 37,
+      "download_count": 134,
       "created_at": "2026-12-02T12:50:27Z",
       "updated_at": "2026-12-02T12:50:49Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-x64.dmg"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 97,
       "digest": "sha256:b96cc02d5f5521881005de0dce329dd1c840f7a5adcc58ddc84f6ed8338180b1",
-      "download_count": 32,
+      "download_count": 75,
       "created_at": "2026-12-02T12:50:27Z",
       "updated_at": "2026-12-02T12:50:27Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-x64.dmg.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 466049577,
       "digest": "sha256:487d949c637063a1a6da7cf8c0660683b8aad3d8e0789dd405ceb83c4fa0ce4d",
-      "download_count": 1285,
+      "download_count": 4021,
       "created_at": "2026-12-02T12:50:27Z",
       "updated_at": "2026-12-02T12:50:56Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-win-x64-setup.exe"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:d9c68af36ebe4ce2026efcfaaa7769cbe5f8a3d88b2aec9477bfd72462774074",
-      "download_count": 86,
+      "download_count": 318,
       "created_at": "2026-12-02T12:50:27Z",
       "updated_at": "2026-12-02T12:50:28Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-win-x64-setup.exe.sha256"
