@@ -1,16 +1,10 @@
-- repo: aur
+- repo: homebrew_casks
   srcname: open-design
-  binname: open-design
-  visiblename: open-design
-  version: 0.27.2
-  origversion: 0.27.2-1
+  visiblename: Open Design
+  version: 0.27.3
+  origversion: null
   status: newest
-  summary: 'Local-first design product: design skills and design systems with your code-agent CLI; daemon and static web UI (CLI: open-design).'
-  maintainers:
-    - refreeze5911@aur
-    - flwc@aur
-  licenses:
-    - Apache-2.0
+  summary: Local-first, agent-native design tool
 - repo: aur
   srcname: open-design-git
   binname: open-design-git
@@ -23,10 +17,16 @@
     - motherofmilk@aur
   licenses:
     - Apache-2.0
-- repo: homebrew_casks
+- repo: aur
   srcname: open-design
-  visiblename: Open Design
-  version: 0.27.2
-  origversion: null
+  binname: open-design
+  visiblename: open-design
+  version: 0.27.3
+  origversion: 0.27.3-1
   status: newest
-  summary: Local-first, agent-native design tool
+  summary: 'Local-first design product: design skills and design systems with your code-agent CLI; daemon and static web UI (CLI: open-design).'
+  maintainers:
+    - refreeze5911@aur
+    - flwc@aur
+  licenses:
+    - Apache-2.0
