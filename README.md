@@ -14,11 +14,11 @@ x install open-design
 
 ## Code insight
 
-Total: **2,396,788** lines of code across **10353** files in the top 5 languages.
+Total: **2,396,893** lines of code across **10353** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,132,948 | 122,549 | 83,718 | 4211 |
+| TypeScript | 1,133,053 | 122,557 | 83,723 | 4211 |
 | Json | 460,732 | 0 | 58 | 1903 |
 | Tsx | 440,298 | 52,541 | 34,851 | 1180 |
 | Html | 164,411 | 3,281 | 4,521 | 2494 |
@@ -33,27 +33,27 @@ Total: **2,396,788** lines of code across **10353** files in the top 5 languages
 ## Release
 
 - **Latest**: `open-design-v0.27.4` (2026-12-09)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 112,641 · **Forks**: 12,637 · **Open issues**: 2,473 · **Contributors**: 476
+- **Stars**: 112,745 · **Forks**: 12,641 · **Open issues**: 2,475 · **Contributors**: 477
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 3830 · **Open PRs**: 1043 · **Closed issues**: 1882 · **Open issues**: 591 · **Commits**: 3896
+- **Releases**: 46 · **Merged PRs**: 3865 · **Open PRs**: 1055 · **Closed issues**: 1885 · **Open issues**: 590 · **Commits**: 3897
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 3 | 49 | 250 | 6 | 100 | 21 |
-| last60d | 2026-10-19 | 7 | 235 | 466 | 40 | 235 | 125 |
-| 90d | 2026-09-19 | 11 | 407 | 610 | 128 | 306 | 221 |
-| last180d | 2026-06-21 | 33 | 2070 | 1003 | 656 | 469 | 1441 |
-| 360d | 2025-12-23 | 46 | 3830 | 1043 | 1882 | 591 | 3718 |
-| last720d | 2024-12-28 | 46 | 3830 | 1043 | 1882 | 591 | 3896 |
+| 30d | 2026-11-19 | 3 | 82 | 258 | 6 | 93 | 22 |
+| last60d | 2026-10-20 | 7 | 251 | 464 | 38 | 231 | 126 |
+| 90d | 2026-09-20 | 11 | 437 | 620 | 130 | 300 | 222 |
+| last180d | 2026-06-22 | 33 | 2082 | 1015 | 647 | 466 | 1442 |
+| 360d | 2025-12-24 | 46 | 3864 | 1055 | 1885 | 590 | 3719 |
+| last720d | 2024-12-29 | 46 | 3864 | 1055 | 1885 | 590 | 3897 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for open-design lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:46:14Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:42:07Z._
