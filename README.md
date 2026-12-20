@@ -33,27 +33,27 @@ Total: **2,396,893** lines of code across **10353** files in the top 5 languages
 ## Release
 
 - **Latest**: `open-design-v0.27.4` (2026-12-09)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 112,745 · **Forks**: 12,641 · **Open issues**: 2,475 · **Contributors**: 477
+- **Stars**: 112,836 · **Forks**: 12,641 · **Open issues**: 2,477 · **Contributors**: 478
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 3865 · **Open PRs**: 1055 · **Closed issues**: 1885 · **Open issues**: 590 · **Commits**: 3897
+- **Releases**: 46 · **Merged PRs**: 3867 · **Open PRs**: 1055 · **Closed issues**: 1902 · **Open issues**: 575 · **Commits**: 3898
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 82 | 258 | 6 | 93 | 22 |
-| last60d | 2026-10-20 | 7 | 251 | 464 | 38 | 231 | 126 |
-| 90d | 2026-09-20 | 11 | 437 | 620 | 130 | 300 | 222 |
-| last180d | 2026-06-22 | 33 | 2082 | 1015 | 647 | 466 | 1442 |
-| 360d | 2025-12-24 | 46 | 3864 | 1055 | 1885 | 590 | 3719 |
-| last720d | 2024-12-29 | 46 | 3864 | 1055 | 1885 | 590 | 3897 |
+| 30d | 2026-11-20 | 2 | 79 | 253 | 6 | 90 | 23 |
+| last60d | 2026-10-21 | 6 | 244 | 448 | 53 | 211 | 127 |
+| 90d | 2026-09-21 | 10 | 431 | 617 | 141 | 283 | 223 |
+| last180d | 2026-06-23 | 33 | 2047 | 1011 | 658 | 448 | 1443 |
+| 360d | 2025-12-25 | 46 | 3866 | 1055 | 1902 | 575 | 3720 |
+| last720d | 2024-12-30 | 46 | 3866 | 1055 | 1902 | 575 | 3898 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for open-design lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:42:07Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:28:06Z._
