@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 432026596,
       "digest": "sha256:72702d837c50fdcbaed4def4767b5497806e0f5236c7d2b4aa6f86c21ca4f4d8",
-      "download_count": 7066,
+      "download_count": 7492,
       "created_at": "2026-12-09T12:29:31Z",
       "updated_at": "2026-12-09T12:29:52Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-mac-arm64.dmg"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:231767179e9cf3b634572ef235b16b9022e1717d4c4aeca89151686d6dd9cf08",
-      "download_count": 783,
+      "download_count": 805,
       "created_at": "2026-12-09T12:29:31Z",
       "updated_at": "2026-12-09T12:29:32Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-mac-arm64.dmg.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 451916686,
       "digest": "sha256:4c30cba0f61d1d4f9f3d8c440bfe97a85640ac416f541d9b543e7f056595f01d",
-      "download_count": 699,
+      "download_count": 767,
       "created_at": "2026-12-09T12:29:31Z",
       "updated_at": "2026-12-09T12:29:52Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-mac-x64.dmg"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 97,
       "digest": "sha256:bf823a48494d94e403eedd7b9bd526379dab383081409ab9cc23919eba47c694",
-      "download_count": 353,
+      "download_count": 359,
       "created_at": "2026-12-09T12:29:31Z",
       "updated_at": "2026-12-09T12:29:32Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-mac-x64.dmg.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 466074077,
       "digest": "sha256:1be3dd03ca75355cb6b4e75c092ffc64eeb2c47e13cbc394a1e095912fdef416",
-      "download_count": 16711,
+      "download_count": 17823,
       "created_at": "2026-12-09T12:29:31Z",
       "updated_at": "2026-12-09T12:29:51Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-win-x64-setup.exe"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:9dde1ef0eee11be0ea5fa64111d4dad53d94bc3a4e7799039cb6c041c0ef8ff2",
-      "download_count": 1422,
+      "download_count": 1520,
       "created_at": "2026-12-09T12:29:32Z",
       "updated_at": "2026-12-09T12:29:32Z",
       "browser_download_url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-win-x64-setup.exe.sha256"
@@ -258,8 +258,8 @@
   "body": "## Summary\n- channel: stable\n- version: 0.27.4\n- R2 metadata: https://releases.open-design.ai/stable/latest/metadata.json\n- E2E report: https://releases.open-design.ai/stable/versions/0.27.4/report.zip\n- mac signed/notarized: true\n- mac x64 signed/notarized: true\n- windows signed: false\n- branch: release/v0.27.4\n- commit: ed27ee546ea8a3a99e8842dbf118c4ecce8073e1\n\nSee [CHANGELOG.md](https://github.com/nexu-io/open-design/blob/open-design-v0.27.4/CHANGELOG.md) for the full release notes.\n\nThis stable release ships mac arm64/x64 DMG and ZIP assets, Windows x64 NSIS installer assets, checksums, updater feed files, and a zipped packaged e2e spec report. Linux AppImage packaging remains optional through the stable Linux lane.\n",
   "reactions": {
     "url": "https://api.github.com/repos/nexu-io/open-design/releases/475154405/reactions",
-    "total_count": 8,
-    "+1": 7,
+    "total_count": 9,
+    "+1": 8,
     "-1": 0,
     "laugh": 0,
     "hooray": 1,
