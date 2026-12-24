@@ -33,27 +33,27 @@ x install open-design
 ## 发布
 
 - **最新版本**: `open-design-v0.27.4` (2026-12-09)
-- **最近提交**: 2026-12-19
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 113,154 · **Fork**: 12,662 · **开放 issue**: 2,484 · **贡献者**: 478
+- **Star**: 113,320 · **Fork**: 12,674 · **开放 issue**: 2,487 · **贡献者**: 478
 
 ## 累计统计
 
-- **发布数**: 46 · **已合并 PR**: 3867 · **开放 PR**: 1061 · **已关闭 issue**: 1905 · **开放 issue**: 579 · **提交数**: 3898
+- **发布数**: 46 · **已合并 PR**: 3879 · **开放 PR**: 1072 · **已关闭 issue**: 1917 · **开放 issue**: 570 · **提交数**: 3900
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 75 | 247 | 5 | 97 | 16 |
-| last60d | 2026-10-24 | 5 | 212 | 421 | 47 | 201 | 100 |
-| 90d | 2026-09-24 | 9 | 388 | 592 | 134 | 277 | 198 |
-| last180d | 2026-06-26 | 33 | 2000 | 1008 | 646 | 446 | 1344 |
-| 360d | 2025-12-28 | 46 | 3866 | 1061 | 1905 | 579 | 3720 |
-| last720d | 2025-01-02 | 46 | 3866 | 1061 | 1905 | 579 | 3898 |
+| 30d | 2026-11-24 | 2 | 87 | 253 | 5 | 96 | 18 |
+| last60d | 2026-10-25 | 5 | 222 | 431 | 45 | 202 | 102 |
+| 90d | 2026-09-25 | 8 | 399 | 600 | 134 | 279 | 200 |
+| last180d | 2026-06-27 | 32 | 2007 | 1019 | 651 | 443 | 1346 |
+| 360d | 2025-12-29 | 46 | 3878 | 1072 | 1917 | 570 | 3722 |
+| last720d | 2025-01-03 | 46 | 3878 | 1072 | 1917 | 570 | 3900 |
 
 ## Release 资产
 
@@ -66,6 +66,10 @@ x install open-design
 | [open-design-0.27.4-win-x64-setup.exe](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-win-x64-setup.exe) | 444.5 MiB | `other` |
 | [open-design-0.27.4-win-x64-setup.exe.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-win-x64-setup.exe.sha256) | 104 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/open-design) 上共有 **5** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
+
 ## 改进这些数据
 
 open-design 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `open-design` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -75,4 +79,4 @@ open-design 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:22:49Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:32:01Z._

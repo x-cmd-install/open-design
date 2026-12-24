@@ -33,27 +33,27 @@ Total: **2,396,893** lines of code across **10353** files in the top 5 languages
 ## Release
 
 - **Latest**: `open-design-v0.27.4` (2026-12-09)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-23
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 113,154 · **Forks**: 12,662 · **Open issues**: 2,484 · **Contributors**: 478
+- **Stars**: 113,320 · **Forks**: 12,674 · **Open issues**: 2,487 · **Contributors**: 478
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 3867 · **Open PRs**: 1061 · **Closed issues**: 1905 · **Open issues**: 579 · **Commits**: 3898
+- **Releases**: 46 · **Merged PRs**: 3879 · **Open PRs**: 1072 · **Closed issues**: 1917 · **Open issues**: 570 · **Commits**: 3900
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 75 | 247 | 5 | 97 | 16 |
-| last60d | 2026-10-24 | 5 | 212 | 421 | 47 | 201 | 100 |
-| 90d | 2026-09-24 | 9 | 388 | 592 | 134 | 277 | 198 |
-| last180d | 2026-06-26 | 33 | 2000 | 1008 | 646 | 446 | 1344 |
-| 360d | 2025-12-28 | 46 | 3866 | 1061 | 1905 | 579 | 3720 |
-| last720d | 2025-01-02 | 46 | 3866 | 1061 | 1905 | 579 | 3898 |
+| 30d | 2026-11-24 | 2 | 87 | 253 | 5 | 96 | 18 |
+| last60d | 2026-10-25 | 5 | 222 | 431 | 45 | 202 | 102 |
+| 90d | 2026-09-25 | 8 | 399 | 600 | 134 | 279 | 200 |
+| last180d | 2026-06-27 | 32 | 2007 | 1019 | 651 | 443 | 1346 |
+| 360d | 2025-12-29 | 46 | 3878 | 1072 | 1917 | 570 | 3722 |
+| last720d | 2025-01-03 | 46 | 3878 | 1072 | 1917 | 570 | 3900 |
 
 ## Release assets
 
@@ -66,6 +66,10 @@ Total: **2,396,893** lines of code across **10353** files in the top 5 languages
 | [open-design-0.27.4-win-x64-setup.exe](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-win-x64-setup.exe) | 444.5 MiB | `other` |
 | [open-design-0.27.4-win-x64-setup.exe.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-win-x64-setup.exe.sha256) | 104 B | `other` |
 
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/open-design). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for open-design lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `open-design` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -75,4 +79,4 @@ Install metadata for open-design lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:22:49Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:32:00Z._
