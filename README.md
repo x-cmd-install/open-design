@@ -14,11 +14,11 @@ x install open-design
 
 ## Code insight
 
-Total: **2,396,893** lines of code across **10353** files in the top 5 languages.
+Total: **2,396,802** lines of code across **10353** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,133,053 | 122,557 | 83,723 | 4211 |
+| TypeScript | 1,132,962 | 122,551 | 83,717 | 4211 |
 | Json | 460,732 | 0 | 58 | 1903 |
 | Tsx | 440,298 | 52,541 | 34,851 | 1180 |
 | Html | 164,411 | 3,281 | 4,521 | 2494 |
@@ -32,28 +32,28 @@ Total: **2,396,893** lines of code across **10353** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `open-design-v0.27.4` (2026-12-09)
-- **Last commit**: 2026-12-23
+- **Latest**: `desktop-next-v1.0.0-beta.2` (2026-12-09)
+- **Last commit**: 2026-12-25
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 113,320 · **Forks**: 12,674 · **Open issues**: 2,487 · **Contributors**: 478
+- **Stars**: 113,466 · **Forks**: 12,686 · **Open issues**: 2,489 · **Contributors**: 478
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 3879 · **Open PRs**: 1072 · **Closed issues**: 1917 · **Open issues**: 570 · **Commits**: 3900
+- **Releases**: 49 · **Merged PRs**: 3936 · **Open PRs**: 866 · **Closed issues**: 1923 · **Open issues**: 566 · **Commits**: 3903
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 87 | 253 | 5 | 96 | 18 |
-| last60d | 2026-10-25 | 5 | 222 | 431 | 45 | 202 | 102 |
-| 90d | 2026-09-25 | 8 | 399 | 600 | 134 | 279 | 200 |
-| last180d | 2026-06-27 | 32 | 2007 | 1019 | 651 | 443 | 1346 |
-| 360d | 2025-12-29 | 46 | 3878 | 1072 | 1917 | 570 | 3722 |
-| last720d | 2025-01-03 | 46 | 3878 | 1072 | 1917 | 570 | 3900 |
+| 30d | 2026-11-25 | 5 | 144 | 251 | 6 | 93 | 0 |
+| last60d | 2026-10-26 | 8 | 276 | 399 | 45 | 201 | 0 |
+| 90d | 2026-09-26 | 11 | 453 | 532 | 135 | 272 | 0 |
+| last180d | 2026-06-28 | 35 | 2053 | 822 | 654 | 439 | 0 |
+| 360d | 2025-12-30 | 49 | 3935 | 866 | 1923 | 566 | 0 |
+| last720d | 2025-01-04 | 49 | 3935 | 866 | 1923 | 566 | 3903 |
 
 ## Release assets
 
@@ -66,10 +66,6 @@ Total: **2,396,893** lines of code across **10353** files in the top 5 languages
 | [open-design-0.27.4-win-x64-setup.exe](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-win-x64-setup.exe) | 444.5 MiB | `other` |
 | [open-design-0.27.4-win-x64-setup.exe.sha256](https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-win-x64-setup.exe.sha256) | 104 B | `other` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/open-design). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for open-design lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `open-design` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -79,4 +75,4 @@ Install metadata for open-design lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:32:00Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:38:55Z._
