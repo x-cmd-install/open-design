@@ -32,28 +32,28 @@ Total: **2,396,802** lines of code across **10353** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `desktop-next-v1.0.0-beta.2` (2026-12-09)
+- **Latest**: `desktop-next-v1.0.0-beta.3` (2026-12-09)
 - **Last commit**: 2026-12-25
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 113,466 · **Forks**: 12,686 · **Open issues**: 2,489 · **Contributors**: 478
+- **Stars**: 113,563 · **Forks**: 12,698 · **Open issues**: 2,492 · **Contributors**: 478
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 3936 · **Open PRs**: 866 · **Closed issues**: 1923 · **Open issues**: 566 · **Commits**: 3903
+- **Releases**: 50 · **Merged PRs**: 3953 · **Open PRs**: 864 · **Closed issues**: 1924 · **Open issues**: 568 · **Commits**: 3903
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 5 | 144 | 251 | 6 | 93 | 0 |
-| last60d | 2026-10-26 | 8 | 276 | 399 | 45 | 201 | 0 |
-| 90d | 2026-09-26 | 11 | 453 | 532 | 135 | 272 | 0 |
-| last180d | 2026-06-28 | 35 | 2053 | 822 | 654 | 439 | 0 |
-| 360d | 2025-12-30 | 49 | 3935 | 866 | 1923 | 566 | 0 |
-| last720d | 2025-01-04 | 49 | 3935 | 866 | 1923 | 566 | 3903 |
+| 30d | 2026-11-26 | 6 | 156 | 244 | 6 | 94 | 21 |
+| last60d | 2026-10-27 | 9 | 282 | 393 | 44 | 202 | 105 |
+| 90d | 2026-09-27 | 12 | 470 | 530 | 136 | 274 | 203 |
+| last180d | 2026-06-29 | 36 | 2055 | 818 | 646 | 439 | 1349 |
+| 360d | 2025-12-31 | 50 | 3952 | 864 | 1924 | 568 | 3725 |
+| last720d | 2025-01-05 | 50 | 3952 | 864 | 1924 | 568 | 3903 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for open-design lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:38:55Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:23:28Z._
