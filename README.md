@@ -32,28 +32,28 @@ Total: **2,399,627** lines of code across **10360** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `desktop-next-v1.0.0-beta.6` (2026-12-09)
-- **Last commit**: 2026-12-29
+- **Latest**: `desktop-next-v1.0.0-beta.7` (2026-12-09)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 114,060 · **Forks**: 12,731 · **Open issues**: 2,509 · **Contributors**: 478
+- **Stars**: 114,186 · **Forks**: 12,741 · **Open issues**: 2,509 · **Contributors**: 479
 
 ## Totals (cumulative)
 
-- **Releases**: 53 · **Merged PRs**: 4076 · **Open PRs**: 963 · **Closed issues**: 1939 · **Open issues**: 570 · **Commits**: 3907
+- **Releases**: 54 · **Merged PRs**: 4163 · **Open PRs**: 950 · **Closed issues**: 1959 · **Open issues**: 550 · **Commits**: 3909
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 9 | 274 | 281 | 6 | 103 | 17 |
-| last60d | 2026-10-31 | 12 | 347 | 479 | 43 | 192 | 73 |
-| 90d | 2026-10-01 | 15 | 579 | 610 | 131 | 271 | 199 |
-| last180d | 2026-07-03 | 38 | 2069 | 908 | 633 | 438 | 1229 |
-| 360d | 2026-01-04 | 53 | 4075 | 963 | 1939 | 570 | 3729 |
-| last720d | 2025-01-09 | 53 | 4075 | 963 | 1939 | 570 | 3907 |
+| 30d | 2026-12-01 | 10 | 360 | 261 | 5 | 96 | 19 |
+| last60d | 2026-11-01 | 13 | 434 | 466 | 60 | 171 | 75 |
+| 90d | 2026-10-02 | 16 | 665 | 596 | 148 | 250 | 201 |
+| last180d | 2026-07-04 | 39 | 2140 | 893 | 650 | 418 | 1231 |
+| 360d | 2026-01-05 | 54 | 4162 | 950 | 1959 | 550 | 3731 |
+| last720d | 2025-01-10 | 54 | 4162 | 950 | 1959 | 550 | 3909 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for open-design lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:58:37Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:00:18Z._
