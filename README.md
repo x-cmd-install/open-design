@@ -32,28 +32,28 @@ Total: **2,399,627** lines of code across **10360** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `desktop-next-v1.0.0-beta.7` (2026-12-09)
+- **Latest**: `desktop-next-v1.0.0-beta.10` (2026-12-09)
 - **Last commit**: 2026-12-31
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 114,186 · **Forks**: 12,741 · **Open issues**: 2,509 · **Contributors**: 479
+- **Stars**: 114,282 · **Forks**: 12,749 · **Open issues**: 2,510 · **Contributors**: 479
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 4163 · **Open PRs**: 950 · **Closed issues**: 1959 · **Open issues**: 550 · **Commits**: 3909
+- **Releases**: 55 · **Merged PRs**: 4175 · **Open PRs**: 962 · **Closed issues**: 1960 · **Open issues**: 550 · **Commits**: 3909
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 10 | 360 | 261 | 5 | 96 | 19 |
-| last60d | 2026-11-01 | 13 | 434 | 466 | 60 | 171 | 75 |
-| 90d | 2026-10-02 | 16 | 665 | 596 | 148 | 250 | 201 |
-| last180d | 2026-07-04 | 39 | 2140 | 893 | 650 | 418 | 1231 |
-| 360d | 2026-01-05 | 54 | 4162 | 950 | 1959 | 550 | 3731 |
-| last720d | 2025-01-10 | 54 | 4162 | 950 | 1959 | 550 | 3909 |
+| 30d | 2026-12-02 | 11 | 370 | 269 | 5 | 94 | 19 |
+| last60d | 2026-11-02 | 14 | 446 | 475 | 57 | 167 | 75 |
+| 90d | 2026-10-03 | 17 | 676 | 606 | 149 | 249 | 201 |
+| last180d | 2026-07-05 | 40 | 2137 | 901 | 650 | 418 | 1231 |
+| 360d | 2026-01-06 | 55 | 4174 | 962 | 1960 | 550 | 3731 |
+| last720d | 2025-01-11 | 55 | 4174 | 962 | 1960 | 550 | 3909 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for open-design lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:00:18Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:24:29Z._
